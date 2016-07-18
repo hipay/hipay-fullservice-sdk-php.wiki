@@ -2,63 +2,18 @@
 
 # HiPay Fullservice SDK PHP
 
-## Requirements
+## Preamble
 
-#### PHP
+The **HiPay Fullservice SDK PHP** is library for developers who want to integrate HiPay Fullservice payment methods to any php platforms (symfony,module CMS,custom website etc ...).
 
-Require php 5.3.0 minimum.
+## Objective
 
-## How to use
+This document describes the requirements, general use cases and installation procedure for HiPay Fullservice SDK PHP.
 
-You need to instanciate 4 objects to make a request:  
 
-- A configuration object who implements [ConfigurationInterface](lib/HiPay/Fullservice/HTTP/Configuration/ConfigurationInterface.php)
-- A client provider inherit from abstract class [\HiPay\Fullservice\HTTP\ClientProvider](lib/HiPay/Fullservice/HTTP/ClientProvider.php)
-- A [SecureVault](lib/HiPay/Fullservice/SecureVault/Client/SecureVaultClient.php) or [Gateway](lib/HiPay/Fullservice/Gateway/Client/GatewayClient.php) client 
+## Table of contents
 
-#### Gateway example:
-
-```php
-//Create configuration object
-$config = new \HiPay\Fullservice\HTTP\Configuration\Configuration("username","password");
-
-//Instanciate client Provider with configuration object
-$clientProvider = new \HiPay\Fullservice\HTTP\SimpleHTTPClient($config);
-
-//Finally create your gateway client
-$gatewayClient = new \HiPay\Fullservice\Gateway\Client\GatewayClient($clientProvider);
-
-//Object request
-$orderRequest = new \HiPay\Fullservice\Gateway\Request\Order\OrderRequest();
-$orderRequest->orderid = "123456";
-$orderRequest->operation = "Sale";
-//etc ...
-
-//Do a request
-$gatewayClient->requestNewOrder($orderRequest);
-
-```
-
-#### Secure Vault example:
-
-```php
-//Create configuration object
-$config = new \HiPay\Fullservice\HTTP\Configuration\Configuration("username","password");
-
-//Instanciate client Provider with configuration object
-$clientProvider = new \HiPay\Fullservice\HTTP\SimpleHTTPClient($config);
-
-//Finally create your gateway client
-$vaultClient = new \HiPay\Fullservice\SecureVault\Client\SecureVaultClient($clientProvider);
-
-//Object request
-$generateTokenRequest = new \HiPay\Fullservice\SecureVault\Request\GenerateTokenRequest();
-$generateTokenRequest->card_number = "4111111111111111";
-$generateTokenRequest->card_expiry_month = "02";
-$generateTokenRequest->card_expiry_year = "2017";
-//etc ...
-
-//Do a request
-$vaultClient->requestGenerateToken($generateTokenRequest);
-
-```
+1. [[Disclaimer]]
+2. [[Prerequisites and recommendations]]
+4. [[Installation]]
+5. [[How to]]
