@@ -1,6 +1,6 @@
-#### PHP
+# Requirement
 
-- Require php 5.3.0 minimum.
+- PHP >= 5.3.0.
 
 # Please note
 
@@ -9,6 +9,6 @@
 
 
 # Next step
-When you're done with this part, go to the next section: [[SDK installation]].
+When you're done with this part, go to the next section: [[Installation]].
 
 [hipay-fullservice-bo]: https://merchant.hipay-tpp.com/
