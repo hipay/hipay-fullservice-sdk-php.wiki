@@ -54,4 +54,4 @@ You can change the branch if you need.
 If not errors displayed, the module is installed.
 
 # Next step
-When you're done with this part, go to the next section: [[How to]].
+When you're done with this part, go to the next section: [[Usage]].
