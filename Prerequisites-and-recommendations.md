@@ -1,11 +1,11 @@
 # Requirement
 
-- PHP >= 5.3.0.
+- PHP >= 5.3.0
+- Composer >= 1.0.0
 
-# Please note
+# Credentials
 
-- Your HiPay Fullservice account must be configured before using/testing SDK PHP [HiPay Fullservice back office][hipay-fullservice-bo].
-- To use this SDK, you will need valid HiPay Fullservice credentials: please contact HiPay to get them.
+You need to generate API credentials in order for the SDK to send requests to the HiPay Fullservice platform. To do so, go in the "Integration" section of the [HiPay Fullservice back office][hipay-fullservice-bo] and then go to "Security Settings".
 
 
 # Next step

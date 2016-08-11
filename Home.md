@@ -16,4 +16,4 @@ This document describes the requirements, general use cases and installation pro
 1. [[Disclaimer]]
 2. [[Prerequisites and recommendations]]
 4. [[Installation]]
-5. [[How to]]
+5. [[Usage]]

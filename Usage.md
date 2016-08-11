@@ -1,10 +1,20 @@
 # How to use
 
-You need to instanciate 4 objects to make a request:  
+## Autoloading
+
+For libraries that specify autoload information, Composer generates a vendor/autoload.php file. You can simply include this file and you will get autoloading for free.  
+`require __DIR__ . '/vendor/autoload.php';`
+
+More infos: https://getcomposer.org/doc/01-basic-usage.md#autoloading
+
+
+## Bases objects to do a request
+
+You need to instantiate 4 objects to make a request:  
 
 - A configuration object who implements [ConfigurationInterface](../../blob/master/lib/HiPay/Fullservice/HTTP/Configuration/ConfigurationInterface.php)
 - A client provider inherit from abstract class [\HiPay\Fullservice\HTTP\ClientProvider](../../blob/master/lib/HiPay/Fullservice/HTTP/ClientProvider.php)
-- A [SecureVault](../../blob/master/lib/HiPay/Fullservice/SecureVault/Client/SecureVaultClient.php) or [Gateway](../../blob/master/lib/HiPay/Fullservice/Gateway/Client/GatewayClient.php) client 
+- A [SecureVault](../../blob/master/lib/HiPay/Fullservice/SecureVault/Client/SecureVaultClient.php) or [Gateway](../../blob/master/lib/HiPay/Fullservice/Gateway/Client/GatewayClient.php) client
 
 #### Gateway example:
 
@@ -24,8 +34,8 @@ $orderRequest->orderid = "123456";
 $orderRequest->operation = "Sale";
 //etc ...
 
-//Do a request
-$gatewayClient->requestNewOrder($orderRequest);
+//Do a request and return \HiPay\Fullservice\Gateway\Model\Transaction.php object
+$transaction = $gatewayClient->requestNewOrder($orderRequest);
 
 ```
 
@@ -48,7 +58,7 @@ $generateTokenRequest->card_expiry_month = "02";
 $generateTokenRequest->card_expiry_year = "2017";
 //etc ...
 
-//Do a request
-$vaultClient->requestGenerateToken($generateTokenRequest);
+//Do a request and return HiPay\Fullservice\SecureVault\Model\PaymentCardToken.php object
+$paymentCardToken=  $vaultClient->requestGenerateToken($generateTokenRequest);
 
 ```
