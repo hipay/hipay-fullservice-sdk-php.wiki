@@ -5,24 +5,24 @@
 For libraries that specify autoload information, Composer generates a vendor/autoload.php file. You can simply include this file and you will get autoloading for free.  
 `require __DIR__ . '/vendor/autoload.php';`
 
-More infos: https://getcomposer.org/doc/01-basic-usage.md#autoloading
+For more information: https://getcomposer.org/doc/01-basic-usage.md#autoloading
 
 
-## Bases objects to do a request
+## Bases objects to make a request
 
 You need to instantiate 4 objects to make a request:  
 
-- A configuration object who implements [ConfigurationInterface](../../blob/master/lib/HiPay/Fullservice/HTTP/Configuration/ConfigurationInterface.php)
-- A client provider inherit from abstract class [\HiPay\Fullservice\HTTP\ClientProvider](../../blob/master/lib/HiPay/Fullservice/HTTP/ClientProvider.php)
+- A configuration object which implements [ConfigurationInterface](../../blob/master/lib/HiPay/Fullservice/HTTP/Configuration/ConfigurationInterface.php)
+- A client provider inherited from abstract class [\HiPay\Fullservice\HTTP\ClientProvider](../../blob/master/lib/HiPay/Fullservice/HTTP/ClientProvider.php)
 - A [SecureVault](../../blob/master/lib/HiPay/Fullservice/SecureVault/Client/SecureVaultClient.php) or [Gateway](../../blob/master/lib/HiPay/Fullservice/Gateway/Client/GatewayClient.php) client
 
 #### Gateway example:
 
 ```php
-//Create configuration object
+//Create a configuration object
 $config = new \HiPay\Fullservice\HTTP\Configuration\Configuration("username","password");
 
-//Instanciate client Provider with configuration object
+//Instantiate client provider with configuration object
 $clientProvider = new \HiPay\Fullservice\HTTP\SimpleHTTPClient($config);
 
 //Finally create your gateway client
@@ -32,9 +32,9 @@ $gatewayClient = new \HiPay\Fullservice\Gateway\Client\GatewayClient($clientProv
 $orderRequest = new \HiPay\Fullservice\Gateway\Request\Order\OrderRequest();
 $orderRequest->orderid = "123456";
 $orderRequest->operation = "Sale";
-//etc ...
+//etc.
 
-//Do a request and return \HiPay\Fullservice\Gateway\Model\Transaction.php object
+//Make a request and return \HiPay\Fullservice\Gateway\Model\Transaction.php object
 $transaction = $gatewayClient->requestNewOrder($orderRequest);
 
 ```
@@ -45,7 +45,7 @@ $transaction = $gatewayClient->requestNewOrder($orderRequest);
 //Create configuration object
 $config = new \HiPay\Fullservice\HTTP\Configuration\Configuration("username","password");
 
-//Instanciate client Provider with configuration object
+//Instantiate client provider with configuration object
 $clientProvider = new \HiPay\Fullservice\HTTP\SimpleHTTPClient($config);
 
 //Finally create your gateway client
@@ -56,9 +56,9 @@ $generateTokenRequest = new \HiPay\Fullservice\SecureVault\Request\GenerateToken
 $generateTokenRequest->card_number = "4111111111111111";
 $generateTokenRequest->card_expiry_month = "02";
 $generateTokenRequest->card_expiry_year = "2017";
-//etc ...
+//etc.
 
-//Do a request and return HiPay\Fullservice\SecureVault\Model\PaymentCardToken.php object
+//Make a request and return HiPay\Fullservice\SecureVault\Model\PaymentCardToken.php object
 $paymentCardToken=  $vaultClient->requestGenerateToken($generateTokenRequest);
 
 ```
