@@ -1,25 +1,25 @@
-# SDK install
+# SDK installation
 
-Before starting the installation, please read all instructions and make sure you've gone through the Prerequisite and recommendations section.
+Before starting the installation, please read all the instructions and make sure you've gone through the Prerequisites and recommendations section.
 
-It's recommended to use Composer to install the HiPay Fullservice SDK for PHP.
+It is recommended to use Composer to install the HiPay Fullservice SDK for PHP.
 
 
 ## Important  
 The installation steps are not final.  
-For now, HiPay Fullservice SDK PHP is **not packaged in packagist**.  
-So, you need to add its repository to your composer.json and run installation from composer command.
+For now, the HiPay Fullservice PHP SDK is **not packaged in Packagist**.  
+Therefore, you need to add its repository to your composer.json file and run installation from Composer command.
 
 ### Using Composer
 
-If your project is not based on composer, you must to install it and create a composer.json file in your root project.
+If your project is not based on Composer, you must install it and create a composer.json file in your root project directory.
 
 + [Composer Installation](https://getcomposer.org/doc/00-intro.md)
 + [Composer Project Setup](https://getcomposer.org/doc/01-basic-usage.md#composer-json-project-setup)
 
-For next, steps you need a command line interface and all commands are executed in your root project directory.
+For the next steps, you need a command line interface; all commands are executed in your root project directory.
 
-##### Add new Repositories  
+##### Add new repositories  
 
   + With command line, run:
 
@@ -43,15 +43,15 @@ $ composer config repositories.101 vcs git@github.com:hipay/hipay-fullservice-sd
 
 ##### SDK installation
 
-Now you can install the SDK with command line:
+You can now install the SDK with command line:
 ```
 $ composer require hipay/hipay-fullservice-sdk-php dev-master
 ```
 **Note:**  
 You can change the branch if you need.  
-*Eg. `composer require hipay/hipay-fullservice-sdk-php dev-develop`*
+*E.g.: `composer require hipay/hipay-fullservice-sdk-php dev-develop`*
 
-If not errors displayed, the module is installed.
+If no errors are displayed, the module is installed.
 
 # Next step
 When you're done with this part, go to the next section: [[Usage]].
