@@ -14,8 +14,8 @@ Therefore, you need to add its repository to your composer.json file and run ins
 
 If your project is not based on Composer, you must install it and create a composer.json file in your root project directory.
 
-+ [Composer Installation](https://getcomposer.org/doc/00-intro.md)
-+ [Composer Project Setup](https://getcomposer.org/doc/01-basic-usage.md#composer-json-project-setup)
++ [Composer installation](https://getcomposer.org/doc/00-intro.md)
++ [Composer project setup](https://getcomposer.org/doc/01-basic-usage.md#composer-json-project-setup)
 
 For the next steps, you need a command line interface; all commands are executed in your root project directory.
 
