@@ -2,4 +2,4 @@
 - [[Prerequisites and recommendations]]
 - [[Installation]]
 - [[Usage]]
-- [[Unit Tests]]
+- [[Unit tests]]
