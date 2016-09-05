@@ -5,7 +5,7 @@
 
 # Credentials
 
-You need to generate API credentials in order for the SDK to send requests to the HiPay Fullservice platform. To do so, go to the "Integration" section of the [HiPay Fullservice back office][hipay-fullservice-bo], then to "Security Settings".
+You need to generate API credentials in order for the SDK to send requests to the HiPay Fullservice platform. To do so, click on the "Integration" tab in the [HiPay Fullservice back office][hipay-fullservice-bo], then on "Security Settings".
 
 
 # Next step
