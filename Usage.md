@@ -8,13 +8,14 @@ For libraries that specify autoload information, Composer generates a vendor/aut
 For more information: https://getcomposer.org/doc/01-basic-usage.md#autoloading
 
 
-## Bases objects to make a request
+## How to make a request
 
 You need to instantiate 4 objects to make a request:  
 
 - A configuration object which implements [ConfigurationInterface](../blob/master/lib/HiPay/Fullservice/HTTP/Configuration/ConfigurationInterface.php)
 - A client provider inherited from abstract class [\HiPay\Fullservice\HTTP\ClientProvider](../blob/master/lib/HiPay/Fullservice/HTTP/ClientProvider.php)
 - A [SecureVault](../blob/master/lib/HiPay/Fullservice/SecureVault/Client/SecureVaultClient.php) or [Gateway](../blob/master/lib/HiPay/Fullservice/Gateway/Client/GatewayClient.php) client
+- An order request
 
 #### Gateway example:
 
