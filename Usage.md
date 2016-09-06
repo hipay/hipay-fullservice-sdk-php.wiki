@@ -26,7 +26,7 @@ $config = new \HiPay\Fullservice\HTTP\Configuration\Configuration("username","pa
 //Instantiate client provider with configuration object
 $clientProvider = new \HiPay\Fullservice\HTTP\SimpleHTTPClient($config);
 
-//Finally create your gateway client
+//Create your gateway client
 $gatewayClient = new \HiPay\Fullservice\Gateway\Client\GatewayClient($clientProvider);
 
 //Object request
