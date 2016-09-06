@@ -15,7 +15,7 @@ You need to instantiate 4 objects to make a request:
 - A configuration object which implements [ConfigurationInterface](../blob/master/lib/HiPay/Fullservice/HTTP/Configuration/ConfigurationInterface.php)
 - A client provider inherited from abstract class [\HiPay\Fullservice\HTTP\ClientProvider](../blob/master/lib/HiPay/Fullservice/HTTP/ClientProvider.php)
 - A [SecureVault](../blob/master/lib/HiPay/Fullservice/SecureVault/Client/SecureVaultClient.php) or [Gateway](../blob/master/lib/HiPay/Fullservice/Gateway/Client/GatewayClient.php) client
-- An order request (../blob/master/lib/HiPay/Fullservice/Gateway/Request/Order/OrderRequest.php)
+- An order request [order request](../blob/master/lib/HiPay/Fullservice/Gateway/Request/Order/OrderRequest.php)
 
 #### Gateway example:
 
