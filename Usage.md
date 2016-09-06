@@ -29,7 +29,7 @@ $clientProvider = new \HiPay\Fullservice\HTTP\SimpleHTTPClient($config);
 //Create your gateway client
 $gatewayClient = new \HiPay\Fullservice\Gateway\Client\GatewayClient($clientProvider);
 
-//Object request
+//Instantiate order request
 $orderRequest = new \HiPay\Fullservice\Gateway\Request\Order\OrderRequest();
 $orderRequest->orderid = "123456";
 $orderRequest->operation = "Sale";
@@ -52,7 +52,7 @@ $clientProvider = new \HiPay\Fullservice\HTTP\SimpleHTTPClient($config);
 //Finally create your gateway client
 $vaultClient = new \HiPay\Fullservice\SecureVault\Client\SecureVaultClient($clientProvider);
 
-//Object request
+//Instantiate Secure Vault request
 $generateTokenRequest = new \HiPay\Fullservice\SecureVault\Request\GenerateTokenRequest();
 $generateTokenRequest->card_number = "4111111111111111";
 $generateTokenRequest->card_expiry_month = "02";
