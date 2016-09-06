@@ -43,7 +43,7 @@ $transaction = $gatewayClient->requestNewOrder($orderRequest);
 #### Secure Vault example:
 
 ```php
-//Create configuration object
+//Create a configuration object
 $config = new \HiPay\Fullservice\HTTP\Configuration\Configuration("username","password");
 
 //Instantiate client provider with configuration object
