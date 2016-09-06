@@ -10,7 +10,7 @@ The installation steps are not final.
 For now, the HiPay Fullservice PHP SDK is **not packaged in Packagist**.  
 Therefore, you need to add its repository to your composer.json file and run the installation from Composer command.
 
-### Using Composer
+### How to use Composer
 
 If your project is not based on Composer, you must install it and create a composer.json file in your root project directory.
 
@@ -21,13 +21,13 @@ For the next steps, you need a command line interface; all commands are executed
 
 ##### Add new repositories  
 
-  + With command line, run:
+  + Run the following command line:
 
 ```
 $ composer config repositories.101 vcs git@github.com:hipay/hipay-fullservice-sdk-php.git
 ```
 
-  + Or edit composer.json and add new repositories:
+  + Or edit composer.json and add new repositories as follows:
 
 ```
 "repositories": {
@@ -43,7 +43,7 @@ $ composer config repositories.101 vcs git@github.com:hipay/hipay-fullservice-sd
 
 ##### SDK installation
 
-You can now install the SDK with command line:
+You can now install the SDK with the following command line:
 ```
 $ composer require hipay/hipay-fullservice-sdk-php dev-master
 ```
