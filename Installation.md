@@ -17,11 +17,8 @@ For the next steps, you need a command line interface; all commands are executed
 
 You can now install the SDK with the following command line:
 ```
-$ composer require hipay/hipay-fullservice-sdk-php dev-master
+$ composer require hipay/hipay-fullservice-sdk-php
 ```
-**Note:**  
-You can change the branch if need be.  
-*E.g.: `composer require hipay/hipay-fullservice-sdk-php dev-develop`*
 
 If no errors are displayed, the module is installed.
 
