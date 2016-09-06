@@ -27,7 +27,7 @@ For the next steps, you need a command line interface; all commands are executed
 $ composer config repositories.101 vcs git@github.com:hipay/hipay-fullservice-sdk-php.git
 ```
 
-  + Or edit composer.json and add new repositories as follows:
+  + Or edit the composer.json file and add new repositories as follows:
 
 ```
 "repositories": {
