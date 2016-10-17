@@ -1,5 +1,0 @@
-- [[Disclaimer]]
-- [[Prerequisites and recommendations]]
-- [[Installation]]
-- [[Usage]]
-- [[Unit tests]]

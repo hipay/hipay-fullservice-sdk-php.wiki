@@ -1,19 +1,7 @@
 [[images/header.jpg]]
 
-# HiPay Fullservice PHP SDK
+# Documentation
 
-## Preamble
+All the documentation can be found on the [HiPay's Developer Portal][doc].
 
-The **HiPay Fullservice PHP SDK** is a library for developers who want to integrate HiPay Fullservice payment methods to any PHP platform (Symfony, CMS module, custom website...).
-
-## Objective
-
-This document describes the requirements, general use cases and installation procedure for the HiPay Fullservice PHP SDK.
-
-
-## Table of contents
-
-1. [[Disclaimer]]
-2. [[Prerequisites and recommendations]]
-4. [[Installation]]
-5. [[Usage]]
+[doc]: https://developer.hipay.com/doc/hipay-fullservice-sdk-php/
